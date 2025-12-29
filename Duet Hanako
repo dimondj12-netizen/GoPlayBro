@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duet HanaKo | Вокальный дуэт и педагоги</title>
+    <style>
+        :root {
+            --primary-color: #e91e63; /* Ярко-розовый */
+            --secondary-color: #fce4ec; /* Светло-розовый фон */
+            --text-color: #333;
+            --white: #ffffff;
+            --shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: linear-gradient(135deg, #e91e63, #ff80ab);
+            color: var(--white);
+            text-align: center;
+            padding: 40px 20px; /* Немного уменьшил отступ */
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+
+        .logo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            font-weight: 300;
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Sections */
+        section {
+            background: var(--white);
+            margin: 20px 0;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* Lists */
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        ul li::before {
+            content: "🌸";
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        /* Achievements Tag Cloud */
+        .cities {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .city-tag {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        /* Social Links Button Style */
+        .social-links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            text-align: center;
+        }
+
+        .btn {
+            display: block;
+            padding: 15px;
+            text-decoration: none;
+            color: var(--white);
+            border-radius: 10px;
+            font-weight: bold;
+            transition: transform 0.2s;
+            text-align: center;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .vk { background-color: #0077FF; }
+        .tg { background-color: #24A1DE; }
+        .inst { background-color: #C13584; }
+        .email { background-color: #555; }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (min-width: 600px) {
+            .social-links {
+                flex-direction: row;
+                justify-content: center;
+            }
+            .btn {
+                width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="image_0.png" alt="Логотип Duet HanaKo" class="logo">
+        <h1>Duet HanaKo</h1>
+        <p class="subtitle">Вокалисты | Педагоги по вокалу | Исполнители Anime OST</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>О нас 🎙💕</h2>
+            <p>Всех приветствуем, мы – вокальный <strong>Duet HanaKo</strong>!</p>
+            <p>Мы являемся профессиональными вокалистами и педагогами, а также страстными поклонниками японской культуры. Исполняем опенинги, эндинги и кавер-версии ваших любимых азиатских песен.</p>
+        </section>
+
+        <section id="achievements">
+            <h2>Наши достижения 🏆</h2>
+            <p>Победители и призёры многих фестивалей азиатской культуры. Имеем опыт работы в жюри как на крупных фестивалях, так и на локальных party.</p>
+            
+            <p><strong>География наших побед:</strong></p>
+            <div class="cities">
+                <span class="city-tag">Казань</span>
+                <span class="city-tag">Москва</span>
+                <span class="city-tag">Ульяновск</span>
+                <span class="city-tag">Уфа</span>
+                <span class="city-tag">Чебоксары</span>
+                <span class="city-tag">Зеленодольск</span>
+                <span class="city-tag">Лениногорск</span>
+                <span class="city-tag">Иннополис</span>
+            </div>
+        </section>
+
+        <section id="content">
+            <h2>Что у нас интересного? ⭐️</h2>
+            <ul>
+                <li><strong>Кругляшочки</strong> с мероприятий и из повседневной жизни.</li>
+                <li><strong>Отзывы, фото и видео</strong> выступлений с концертов, конкурсов и фестивалей.</li>
+                <li><strong>Видео кавер-версий</strong> популярных азиатских песен.</li>
+            </ul>
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+            <p>👀 <strong>Где нас увидеть:</strong> На аниме-фестивалях и пати Казани и близлежащих городов.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Связаться с нами 🌐</h2>
+            <p style="text-align: center; margin-bottom: 20px;">Присоединяйтесь к нам, подписывайтесь на канал и следите за новостями! Будем рады вашим репостам.</p>
+            
+            <div class="social-links">
+                <a href="https://vk.com/duet_hanako" class="btn vk" target="_blank">ВКонтакте</a>
+                <a href="https://t.me/duet_hanako" class="btn tg" target="_blank">Telegram</a>
+                <a href="https://www.instagram.com/duet_hanako" class="btn inst" target="_blank">Instagram</a>
+                <a href="mailto:hamidullinygg@mail.ru" class="btn email">Написать на E-mail</a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Duet HanaKo. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
